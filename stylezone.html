@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style Zone | Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="menu">☰</div>
+    <h1>STYLE ZONE</h1>
+    <div class="header-icons">
+        <span>♡</span>
+        <span>🛍 <b id="cartCount">0</b></span>
+    </div>
+</header>
+
+<!-- HOME PAGE -->
+<section class="hero">
+    <div class="hero-text">
+        <h2>STYLE<br>THAT<br>ELEVATES<br>YOU</h2>
+        <p>Discover your beauty. Define your style.</p>
+        <button onclick="goToCollection()">SHOP NOW →</button>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800"
+         alt="Fashion collection">
+    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800"
+         alt="Women's fashion">
+</section>
+
+<!-- COLLECTION -->
+<section class="collection" id="collections">
+    <h2>OUR DRESS COLLECTIONS</h2>
+    <p class="subtitle">Explore our latest fashion collection</p>
+
+    <div class="products" id="products"></div>
+</section>
+
+<!-- CUSTOMER DETAILS -->
+<div class="modal" id="customerModal">
+    <div class="modal-content">
+
+        <span class="close" onclick="closeForm()">×</span>
+
+        <h2>Customer Details</h2>
+
+        <div id="selectedProduct"></div>
+
+        <form id="customerForm">
+
+            <input type="text" id="name"
+                   placeholder="Full Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Email Address" required>
+
+            <input type="tel" id="phone"
+                   placeholder="Phone Number"
+                   pattern="[0-9]{10}" maxlength="10" required>
+
+            <textarea id="address"
+                      placeholder="Delivery Address"
+                      required></textarea>
+
+            <button type="submit">PROCEED TO PAYMENT</button>
+
+        </form>
+    </div>
+</div>
+
+<!-- PAYMENT DEMO -->
+<div class="modal" id="paymentModal">
+    <div class="modal-content payment-box">
+
+        <span class="close" onclick="closePayment()">×</span>
+
+        <h2>Payment Details</h2>
+
+        <p>Selected Product:</p>
+        <h3 id="paymentProduct"></h3>
+
+        <h2 id="paymentAmount"></h2>
+
+        <p class="test-label">DEMO PAYMENT MODE</p>
+
+        <button onclick="placeOrder()">PAY NOW</button>
+
+        <p class="small-text">
+            Demo only. No real money will be deducted.
+        </p>
+    </div>
+</div>
+
+<!-- ORDER SUCCESS -->
+<div class="modal" id="successModal">
+    <div class="modal-content success-box">
+
+        <div class="success-icon">✓</div>
+
+        <h2>ORDER PLACED SUCCESSFULLY!</h2>
+
+        <p>Thank you for shopping with Style Zone.</p>
+        <p>Your order has been confirmed.</p>
+
+        <h3 id="orderCustomer"></h3>
+
+        <button onclick="continueShopping()">
+            CONTINUE SHOPPING
+        </button>
+    </div>
+</div>
+
+<footer>
+    <h2>STYLE ZONE</h2>
+    <p>Your Fashion, Your Style.</p>
+    <p>© 2026 Style Zone. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
