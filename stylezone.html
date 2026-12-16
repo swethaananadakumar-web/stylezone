@@ -10,15 +10,31 @@
 
 <header>
     <div class="menu">☰</div>
-    <h1>STYLE ZONE</h1>
+    <h1>STYLE ZONE</h1> 
+    <nav>
+  <ul>
+    <li><a href="#home">HOME</a></li>
+    <li><a href="#collections">SHOP</a></li>
+    <li><a href="#collections">COLLECTIONS</a></li>
+    <li><a href="#products">NEW IN</a></li>
+    <li><a href="#sale">SALE</a></li>
+    <li><a href="#about">ABOUT</a></li>
+  </ul>
+</nav>
+    
     <div class="header-icons">
-        <span>♡</span>
-        <span>🛍 <b id="cartCount">0</b></span>
-    </div>
+    <span>♡</span>
+
+    <a href="#cart" class="cart-icon">
+        🛒
+        <span id="cartCount">0</span>
+    </a>
+</div>
 </header>
+<div id="cartMessage" class="cart-message"></div>
 
 <!-- HOME PAGE -->
-<section class="hero">
+<section class="hero" id="home">
     <div class="hero-text">
         <h2>STYLE<br>THAT<br>ELEVATES<br>YOU</h2>
         <p>Discover your beauty. Define your style.</p>
@@ -35,8 +51,58 @@
 <section class="collection" id="collections">
     <h2>OUR DRESS COLLECTIONS</h2>
     <p class="subtitle">Explore our latest fashion collection</p>
+ 
+    <h2>WOMEN'S WEAR</h2>
+    <p class="subtitle">Elegant styles For Every Occasion</p>
 
     <div class="products" id="products"></div>
+</section>
+
+<!-- MENS'S FORMAL WEAR -->
+<section class="collection" id="sale">
+
+    <h2>MEN'S FORMAL WEAR</h2>
+
+    <p class="subtitle">
+        Redefine Your Professional Style
+    </p>
+
+    <div class="products" id="mensProducts"></div> 
+
+</section>
+
+<!-- ACCESSORIES COLLECTION -->
+
+<section class="collection" id="accessories">
+
+    <h2>ACCESSORIES COLLECTION</h2>
+
+    <p class="subtitle">
+        Complete Your Look With Style
+    </p>
+
+    <div class="products" id="accessoryProducts"></div>
+
+</section>
+
+<!-- SHOPPING CART -->
+<section class="cart-section" id="cart">
+
+    <h2>MY SHOPPING CART ♡</h2>
+    <p class="cart-subtitle">Your favourite styles are waiting for you!</p>
+
+    <div id="cartItems" class="cart-items">
+        <!-- Cart products will appear here -->
+    </div>
+
+    <div class="cart-summary">
+        <h3 id="cartTotal">Total: ₹0</h3>
+
+        <button class="checkout-btn" onclick="checkoutCart()">
+            PROCEED TO CHECKOUT →
+        </button>
+    </div>
+
 </section>
 
 <!-- CUSTOMER DETAILS -->
@@ -113,10 +179,61 @@
     </div>
 </div>
 
+<section id="about" class="about-section">
+
+    <p class="small-title">WELCOME TO STYLEZONE</p>
+
+    <h1>Fashion Begins With You!</h1>
+
+    <p>
+        At StyleZone, we believe fashion is more than
+        just clothing – it's a way to express your personality.
+    </p>
+
+    <p>
+        We bring together the latest fashion trends,
+        elegant outfits, and beautiful accessories
+        to make every look special.
+    </p>
+
+    <h2>What Makes Us Special?</h2>
+
+    <div class="about-cards">
+        <div>
+            <h3>👗 Latest Trends</h3>
+            <p>Fashionable outfits for every occasion.</p>
+        </div>
+
+        <div>
+            <h3>💎 Unique Accessories</h3>
+            <p>Beautiful accessories to complete your look.</p>
+        </div>
+
+        <div>
+            <h3>💰 Affordable Prices</h3>
+            <p>Stylish collections at affordable prices.</p>
+        </div>
+
+        <div>
+            <h3>🛍️ Easy Shopping</h3>
+            <p>A simple and comfortable shopping experience.</p>
+        </div>
+    </div>
+
+    <h2>Our Mission</h2>
+    <p>To make fashion simple, affordable and accessible to everyone.</p>
+
+    <h2>Our Vision</h2>
+    <p>To become a trusted fashion destination for everyone.</p>
+
+    <h3>Be Unique. Be Stylish. Be You!</h3>
+
+</section>
+
 <footer>
-    <h2>STYLE ZONE</h2>
+    <h2>STYLEZONE</h2>
     <p>Your Fashion, Your Style.</p>
-    <p>© 2026 Style Zone. All Rights Reserved.</p>
+    <p>© 2026 StyleZone. All Rights Reserved.</p>
 </footer>
 
 <script src="script.js"></script>
